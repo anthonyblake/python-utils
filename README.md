@@ -1,6 +1,6 @@
 [![Security: SkillsLLM](https://skillsllm.com/security-check/badge.svg?owner=anthonyblake&repo=python-utils)](https://skillsllm.com/security-check/oTTV28IiahpI)
 
-**upscale_png.py usage**
+# **upscale_png.py usage**
 
 **Setup**
 
